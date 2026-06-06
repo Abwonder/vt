@@ -1,0 +1,19 @@
+{
+    "api_keys": [
+        "070c568720916e80a03cda52deef298c0fd1492f74292adc7438c4d77c5c6e87",
+        "1396df2b7b3028ca308a0f01d0bd12eeb518af681aa6b2baa0d09daeb519b74e",
+        "bf841a9ce2a9938a6916a4afdec3650645c06d8315cf2d24538e052f4a97df2c",
+        "099466529d16f11466dce0ba24a3448a2dc2a39292e42207c0ed4dd6b045dbf3",
+        "4854ae210f315be13989c107b5fb1013e4b2803c2ea7ce66e78b92fff3a0ebc3",
+        "070c568720916e80a03cda52deef298c0fd1492f74292adc7438c4d77c5c6e87",
+        "de892dfc6a6f2c67b3042a54a6d4000d2289713e52831c3c4b7d43663ce50579",
+        "1de10f90ca1e2f53ee93280abcb3a4ac33120582c1b973ce62fa24412b5021ad",
+        "d838db7664bad48e3e2af8169423ae49942b4854b08297ca9c69177f5a6bc775"
+    ],
+    "indicator_type": "hash",
+    "output_dir": "vt_results",
+    "processed_dir": "processed_inputs",
+    "complete_dir": "complete_files",
+    "raw_dir": "",
+    "log_file": "pipeline.log"
+}

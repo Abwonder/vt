@@ -1,0 +1,7 @@
+pandas
+requests
+tqdm
+openpyxl
+xlrd
+streamlit
+gradio

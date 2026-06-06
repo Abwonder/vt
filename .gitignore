@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+
+# Editor directories
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and runtime
+pipeline.log
+*.log
+
+# Build
+dist/
+build/
+
+# Outputs
+processed_inputs/
+complete_files/
+
+# Secrets
+.env
+*.pem
+
+# Test/cache
+.pytest_cache/
